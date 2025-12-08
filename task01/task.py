@@ -1,5 +1,5 @@
 """
-Module for encrypting and decrypting text using the Vigenère cipher.
+This is a module for encrypting and decrypting text using the Vigenère cipher.
 
 The Vigenère cipher is a polyalphabetic encryption method that uses
 a sequence of different Caesar ciphers based on the letters of a keyword.
